@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XatSpace Profile Mick</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #6a0dad, #ffffff);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header {
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 20px;
+            color: #ffe4e1;
+            text-shadow: 0 0 10px rgba(255,255,255,0.8);
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 5px #ffffff, 0 0 10px #ffd700;
+            }
+            to {
+                text-shadow: 0 0 20px #ffffff, 0 0 30px #ffd700;
+            }
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+        }
+
+        .social-icons img {
+            width: 40px;
+            height: 40px;
+            transition: transform 0.3s, filter 0.3s;
+        }
+
+        .social-icons img:hover {
+            transform: scale(1.2);
+            filter: drop-shadow(0 0 5px #ff69b4);
+        }
+
+        /* Containers */
+        .container-boxes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .container-box {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255,255,255,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .container-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(255,255,255,0.9);
+        }
+        
+        .container-box h2 {
+            color: #ffb6c1;
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+
+        /* Floral Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/floral-white.png');
+            opacity: 0.2;
+            z-index: -2;
+        }
+
+        /* Star Animation */
+        .stars {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            overflow: hidden;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .stars span {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: white;
+            box-shadow: 0 0 10px rgba(255,255,255,0.5);
+            animation: twinkling 5s infinite;
+        }
+
+        @keyframes twinkling {
+            0% { transform: translateY(0); opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { transform: translateY(100vh); opacity: 0; }
+        }
+
+        .stars span:nth-child(1) { top: 10%; left: 5%; animation-duration: 7s; }
+        .stars span:nth-child(2) { top: 20%; left: 20%; animation-duration: 8s; }
+        .stars span:nth-child(3) { top: 40%; left: 40%; animation-duration: 5s; }
+        .stars span:nth-child(4) { top: 60%; left: 60%; animation-duration: 6s; }
+        .stars span:nth-child(5) { top: 80%; left: 80%; animation-duration: 4s; }
+
+        /* Butterfly Animations */
+        .butterfly {
+            position: fixed;
+            width: 100px;
+            height: auto;
+        }
+
+        /* Butterfly 1 */
+        .butterfly1 {
+            bottom: -100px;
+            left: 30%;
+            animation: fly1 6s infinite ease-in-out;
+        }
+
+        @keyframes fly1 {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(180deg); }
+        }
+
+        /* Butterfly 2 */
+        .butterfly2 {
+            bottom: -100px;
+            left: 50%;
+            animation: fly2 8s infinite ease-in-out;
+        }
+
+        @keyframes fly2 {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(180deg); }
+        }
+
+        /* Butterfly 3 */
+        .butterfly3 {
+            bottom: -100px;
+            left: 70%;
+            animation: fly3 7s infinite ease-in-out;
+        }
+
+        @keyframes fly3 {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(180deg); }
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.2em;
+            color: #ffe4e1;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="stars">
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Butterflies -->
+    <img src="https://xatimg.com/image/3dWQ531sDVB8.png" class="butterfly butterfly1" alt="Butterfly 1">
+    <img src="https://xatimg.com/image/3dWQ531sDVB8.png" class="butterfly butterfly2" alt="Butterfly 2">
+    <img src="https://xatimg.com/image/3dWQ531sDVB8.png" class="butterfly butterfly3" alt="Butterfly 3">
+
+    <div class="container">
+        <header class="header">
+            Welcome to My xatspace!
+        </header>
+
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="Facebook">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" alt="Twitter">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram">
+            </a>
+            <a href="https://youtube.com" target="_blank">
+                <img src="https://img.icons8.com/ios-filled/50/ffffff/youtube-play.png" alt="YouTube">
+            </a>
+        </div>
+
+        <div class="container-boxes">
+            <div class="container-box">
+                <h2>About Me</h2>
+                <p>Learn more about my passion for flowers and creativity.</p>
+            </div>
+            <div class="container-box">
+                <h2>Games</h2>
+                <p>Discover the fun games I enjoy playing online!</p>
+            </div>
+            <div class="container-box">
+                <h2>Contact</h2>
+                <p>Feel free to reach out for collaborations or just to chat.</p>
+            </div>
+            <div class="container-box">
+                <h2>My Chats</h2>
+                <p>Join my latest group chats and discussions on Xat.</p>
+            </div>
+            <div class="container-box">
+                <h2>My Forum Profile</h2>
+                <p>Check out my forum profile and see my contributions.</p>
+            </div>
+            <div class="container-box">
+                <h2>My Zodiac Sign</h2>
+                <p>Find out my zodiac sign and how it reflects my personality!</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            © 2026 Mick - 10004 | Love 💜
+        </footer>
+    </div>
+</body>
+</html>
+
